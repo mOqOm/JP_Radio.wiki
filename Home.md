@@ -1,4 +1,4 @@
-##　JP_Radioのバージョンについて
+## JP_Radioのバージョンについて
 
 JP_RadioはVolumioのバージョンに合わせて命名しております。
 例えばVolumio 3用のJP_Radioの場合であれば「v3.x.x」と先頭にv3としています。

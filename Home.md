@@ -4,7 +4,7 @@ JP_RadioはVolumioのバージョンに合わせて命名しております。
 例えばVolumio 3用のJP_Radioの場合であれば「v3.x.x」と先頭にv3としています。
 
 ## Volumioでのインストール方法
-### Volumio 3
+### Volumio 3でインストールする場合
 ※以下Gitコマンドでは、ブランチをv3.2.0に指定していますので、使用になるブランチに切り替えてください。
 ```
 git clone https://github.com/mOqOm/JP_Radio.git -b v3.2.0

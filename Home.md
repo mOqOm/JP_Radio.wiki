@@ -16,8 +16,15 @@ volumio plugin refresh
 volumio vrestart
 ```
 
-## Jestを使用したテストの実行方法について
+## 開発者向け情報
+
+### Jestを使用したテストの実行方法について
 プロジェクトをCloneし、ディレクトリに移動して以下コマンドを実行するとTestが実行されます。
 ```
 npm test
+```
+
+### ログを取得する(JP_Radioプラグインだけに絞る)
+```
+volumio livelog | grep --color=always jp_radio
 ```

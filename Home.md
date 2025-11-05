@@ -15,6 +15,16 @@ volumio plugin refresh
 volumio vrestart
 ```
 
+### Volumio 3でインストールする場合(master)
+```
+git clone https://github.com/mOqOm/JP_Radio.git
+cd ./JP_Radio
+npm install
+npm run build
+volumio plugin refresh
+volumio vrestart
+```
+
 ## 開発者向け情報
 
 ### Jestを使用したテストの実行方法について

@@ -21,6 +21,7 @@ git clone https://github.com/mOqOm/JP_Radio.git
 cd ./JP_Radio
 npm install
 mkdir -p /data/plugins/music_service/jp_radio
+npm run build
 volumio plugin refresh
 volumio vrestart
 ```

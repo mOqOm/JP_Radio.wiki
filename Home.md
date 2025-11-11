@@ -34,6 +34,11 @@ volumio vrestart
 npm test
 ```
 
+#### UnitTest毎のJestの実行
+```
+npm test radiko-xml.util.test.ts
+```
+
 ### ログを取得する(JP_Radioプラグインだけに絞る)
 ```
 volumio livelog | grep --color=always jp_radio

@@ -15,9 +15,10 @@ volumio plugin refresh
 volumio vrestart
 ```
 
-### Volumio 4でインストールする場合(v4.0.1・安定版)
+### Volumio 4でインストールする場合(v4.0.1相当・安定版/main)
+※v4.0.1はmainブランチにマージ済みのため、ブランチ指定は不要です。
 ```
-git clone https://github.com/mOqOm/JP_Radio.git -b v4.0.1
+git clone https://github.com/mOqOm/JP_Radio.git
 cd ./JP_Radio
 npm install
 npm run build

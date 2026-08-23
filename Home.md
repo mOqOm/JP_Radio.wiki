@@ -7,7 +7,7 @@ JP_RadioはVolumioのバージョンに合わせて命名しております。
 ### Volumio 4でインストールする場合(v4.1.0・最新版)
 ※以下Gitコマンドでは、ブランチをv4.1.0に指定していますので、使用するブランチ(バージョン)に切り替えてください。
 ```
-git clone https://github.com/mOqOm/JP_Radio.git -b v4.1.0
+git clone https://github.com/mOqOm/JP_Radio.git -b v4.1.1
 cd ./JP_Radio
 npm install
 npm run build
@@ -15,8 +15,8 @@ volumio plugin refresh
 volumio vrestart
 ```
 
-### Volumio 4でインストールする場合(v4.0.1相当・安定版/main)
-※v4.0.1はmainブランチにマージ済みのため、ブランチ指定は不要です。
+### Volumio 4でインストールする場合(v4.1.0相当・安定版/main)
+※v4.1.0はmainブランチにマージ済みのため、ブランチ指定は不要です。
 ```
 git clone https://github.com/mOqOm/JP_Radio.git
 cd ./JP_Radio
